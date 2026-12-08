@@ -1,30 +1,78 @@
-# Coffee-Shop-Sales-Analyses-
-An exploratory sales analysis of coffee shop transactions from January to June, using SQL, Excel and Power BI to examine revenue, product performance, store performance and sales patterns.
+# Coffee Shop Sales Analysis
 
-Coffee Shop Sales Analysis 
-1. Overview
-This project focuses on analysing coffee shop transaction data covering January to June. The objective is to explore sales performance, identify patterns in customer activity, and understand how different stores and products contribute to revenue.
-The analysis examines key business metrics, including total revenue, units sold, transaction activity, product performance, and sales trends across different days and times.
+## 1. Overview of the Case Study
 
-2. Process
-The project followed these steps:
-Data Exploration: Examined the dataset structure, columns, and transaction information to understand the available data.
-Data Quality Checks: Investigated duplicate transaction IDs, missing values, and unusual transaction quantities.
-Data Preparation: Used SQL to organise the data, calculate key metrics, and classify sales by time of day and day type.
-Data Analysis: Analysed revenue trends, store performance, product categories, and customer activity across different days and hours.
-Data Visualisation: Developed dashboards and charts using Microsoft Excel, Power BI, Data Studio, Databricks, and Lovable to explore and present sales performance.
-Recommendations: Identified areas for further investigation and developed potential recommendations based on the analysis.
+### Project Background
+This project focuses on analysing coffee shop sales data to understand business performance, identify sales trends and generate insights that can support better business decisions.
 
-3. Summary
-This project provided an opportunity to apply data analytics techniques to a practical business scenario. By analysing coffee shop transaction data, I explored sales trends, revenue distribution, product performance, and customer activity.
-The dashboards present the findings visually, making it easier to compare performance across stores, products, and time periods.
-Through this project, I strengthened my understanding of SQL, data preparation, data analysis, and dashboard development. It also allowed me to practise using different tools to transform raw data into meaningful business information.
+The dataset contains sales records covering January to June across three coffee shop locations.
 
-4. Tools Used
-SQL: Data exploration, preparation, aggregation, and analysis.
-Databricks: Writing and executing SQL queries.
-Microsoft Excel: Data analysis, pivot tables, charts, and dashboard development.
-Microsoft Power BI: Data visualisation and dashboard development.
-Data Studio: Dashboard creation and data visualisation.
-Lovable: Dashboard development and data presentation.
-GitHub: Project documentation and portfolio management.
+### Business Problem
+The business needs a clearer understanding of its sales performance across different locations and months. Analysing the data can help identify strong-performing stores, monitor revenue trends and highlight opportunities for improvement.
+
+### Project Objectives
+- Analyse overall sales and revenue performance.
+- Compare performance across the three store locations.
+- Identify monthly sales trends.
+- Evaluate key business performance indicators.
+- Develop interactive dashboards to communicate findings.
+- Provide recommendations based on the analysis.
+
+## 2. Project Process / Methodology
+
+The project followed a structured data analytics process:
+
+1. **Data Understanding:** Explored the dataset to understand its structure, fields and available information.
+2. **Data Preparation:** Prepared and organised the raw data for analysis.
+3. **Data Processing:** Used Databricks and SQL to work with and analyse the dataset.
+4. **Data Validation:** Checked the processed data to ensure the results were consistent and reliable.
+5. **Exploratory Data Analysis:** Examined revenue, monthly performance and store-level sales patterns.
+6. **Dashboard Development:** Created interactive dashboards to present the findings in an accessible format.
+7. **Reporting and Recommendations:** Summarised the results and developed recommendations to support business decision-making.
+
+## 3. Tools Used
+
+| Tool | Purpose |
+|---|---|
+| Databricks | Data exploration, processing and analysis |
+| SQL | Querying, transforming and analysing data |
+| Excel | Data analysis and interactive dashboard development |
+| Power BI | Interactive business intelligence dashboard |
+| Looker Studio | Data visualisation and reporting |
+| Lovable | Development of an interactive dashboard experience |
+| Microsoft PowerPoint | Presentation of project findings and recommendations |
+
+## 4. Key Insights
+
+### Overall Performance
+- The business generated total revenue of **$698,812.33** during the January–June analysis period.
+- The analysis covered three coffee shop locations.
+- Astoria was the top-performing store based on revenue.
+
+### Business Insights
+The analysis provided an opportunity to:
+- Compare revenue performance across store locations.
+- Monitor monthly sales performance.
+- Identify differences in performance between locations.
+- Use key performance indicators to evaluate business results.
+- Present sales information through interactive dashboards.
+
+### Recommendations
+Based on the analysis, the business can:
+
+1. **Strengthen top-performing locations:** Examine successful sales patterns at Astoria and identify practices that could be applied to other locations.
+2. **Monitor monthly performance:** Track revenue and other key performance indicators to identify changes in business performance.
+3. **Improve decision-making:** Use dashboard insights to support operational and sales planning.
+4. **Investigate performance differences:** Explore factors that may contribute to variations in sales across locations.
+
+## Project Deliverables
+
+The project includes data processing and analysis work, interactive dashboards and a presentation of the findings.
+
+The dashboards follow a four-page structure:
+- Cover Page
+- Executive Summary
+- Detailed Analysis
+- Glossary
+
+The project demonstrates the application of data analytics tools and techniques to transform raw sales data into meaningful business insights.
